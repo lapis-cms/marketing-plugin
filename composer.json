@@ -1,0 +1,58 @@
+{
+    "name": "lapis/marketing",
+    "description": "GA4, GTM, Google Ads, Meta/TikTok/LinkedIn/X/Pinterest pixels, Clarity, Hotjar, Plausible, Umami, Fathom, Matomo and domain verifications for Lapis CMS",
+    "type": "library",
+    "keywords": [
+        "lapis",
+        "lapis-plugin",
+        "marketing",
+        "analytics",
+        "ga4",
+        "gtm",
+        "pixel",
+        "cms"
+    ],
+    "homepage": "https://lapis-cms.dev",
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/lapis-cms/marketing-plugin/issues",
+        "source": "https://github.com/lapis-cms/marketing-plugin",
+        "docs": "https://lapis-cms.dev/docs/plugins"
+    },
+    "require": {
+        "php": "^8.5",
+        "lapis/cms": "^1.1"
+    },
+    "require-dev": {
+        "pestphp/pest": "^5.3",
+        "carthage-software/mago": "^1.62"
+    },
+    "autoload": {
+        "psr-4": {
+            "Lapis\\Marketing\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Lapis\\Marketing\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "format": "mago fmt",
+        "lint": "mago lint",
+        "analyze": "mago analyze",
+        "check": [
+            "mago fmt --check",
+            "@lint",
+            "@analyze",
+            "@test"
+        ]
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable"
+}
