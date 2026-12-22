@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 – 2026-12-22
 
 - Added the read-only `marketing_status` MCP tool via `Lapis\Events\McpRegistering` (requires `lapis/cms` `^1.3`, gated by the `settings` administrator ability).
 
