@@ -22,3 +22,7 @@ When [`lapis/cookie-consent`](https://github.com/lapis-cms/cookie-consent-plugin
 ## Clean data & page cache
 
 Scripts are skipped for signed-in editors, preview links and non-production environments (unless **Load outside production** is enabled). Consent state is read in the browser only, so anonymous pages stay in Lapis's page cache.
+
+## MCP
+
+Requires `lapis/cms` `^1.3`. Registers the read-only `marketing_status` MCP tool (administrator `settings` ability) returning active marketing/analytics integrations, domain verifications, consent mode, `has_cookie_tools`, `cookie_consent_active`, and any `invalid_settings` keys.
