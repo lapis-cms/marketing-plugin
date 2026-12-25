@@ -1,6 +1,10 @@
 # Lapis Marketing
 
-GA4, Google Tag Manager, Google Ads, Meta/TikTok/LinkedIn/X/Pinterest pixels, Microsoft Clarity, Hotjar, Plausible, Umami, Fathom, Matomo, domain verifications and automatic form conversion tracking for [Lapis CMS](https://lapis-cms.dev).
+Connect [Lapis CMS](https://lapis-cms.dev) to your analytics and advertising services. You can verify domains and count form submissions as conversions.
+
+- Google services: Google Analytics 4 (GA4), Google Tag Manager and Google Ads.
+- Advertising pixels: Meta, TikTok, LinkedIn, X and Pinterest.
+- Analytics: Microsoft Clarity, Hotjar, Plausible, Umami, Fathom and Matomo.
 
 ```bash
 composer require lapis/marketing
